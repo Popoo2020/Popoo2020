@@ -1,0 +1,17 @@
+test_end_to_end (test_lab.Lifecycle.test_end_to_end) ... ok
+test_expiry_boundaries (test_lab.Lifecycle.test_expiry_boundaries) ... ok
+test_failure_retains_original (test_lab.Lifecycle.test_failure_retains_original) ... ok
+test_policy (test_lab.Lifecycle.test_policy) ... ok
+test_renewal_guards (test_lab.Lifecycle.test_renewal_guards) ... ok
+test_revoke_guards (test_lab.Lifecycle.test_revoke_guards) ... ok
+test_roles (test_lab.Lifecycle.test_roles) ... ok
+test_rotation (test_lab.Lifecycle.test_rotation) ... ok
+test_stale_crl (test_lab.Lifecycle.test_stale_crl) ... ok
+test_untrusted_issuer (test_lab.Lifecycle.test_untrusted_issuer) ... ok
+test_wrong_hostname (test_lab.Lifecycle.test_wrong_hostname) ... ok
+test_wrong_purpose (test_lab.Lifecycle.test_wrong_purpose) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.137s
+
+OK

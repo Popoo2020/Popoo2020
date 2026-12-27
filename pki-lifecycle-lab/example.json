@@ -1,0 +1,74 @@
+{
+  "before": [
+    {
+      "profile": "tls",
+      "subject": "station.factory.test",
+      "serial": "0x33df203f6b10b830f41ab2a48d7463202fa62c59",
+      "expires": "2027-01-06T21:40:43+00:00",
+      "status": "renew"
+    },
+    {
+      "profile": "device",
+      "subject": "sensor-07",
+      "serial": "0x767f567b2e55816ee8f63250bbc487031a4ff0b4",
+      "expires": "2027-03-27T21:40:43+00:00",
+      "status": "valid"
+    },
+    {
+      "profile": "user",
+      "subject": "operator-04",
+      "serial": "0x502b082caa726fca690cbbe094be8f613966dc88",
+      "expires": "2027-03-27T21:40:43+00:00",
+      "status": "valid"
+    },
+    {
+      "profile": "signing",
+      "subject": "firmware-build",
+      "serial": "0x52db96cbece9e403ecbe4742fedbe273380637b5",
+      "expires": "2027-03-27T21:40:43+00:00",
+      "status": "valid"
+    }
+  ],
+  "after": [
+    {
+      "profile": "tls",
+      "subject": "station.factory.test",
+      "serial": "0x33df203f6b10b830f41ab2a48d7463202fa62c59",
+      "expires": "2027-01-06T21:40:43+00:00",
+      "status": "revoked"
+    },
+    {
+      "profile": "device",
+      "subject": "sensor-07",
+      "serial": "0x767f567b2e55816ee8f63250bbc487031a4ff0b4",
+      "expires": "2027-03-27T21:40:43+00:00",
+      "status": "valid"
+    },
+    {
+      "profile": "user",
+      "subject": "operator-04",
+      "serial": "0x502b082caa726fca690cbbe094be8f613966dc88",
+      "expires": "2027-03-27T21:40:43+00:00",
+      "status": "valid"
+    },
+    {
+      "profile": "signing",
+      "subject": "firmware-build",
+      "serial": "0x52db96cbece9e403ecbe4742fedbe273380637b5",
+      "expires": "2027-03-27T21:40:43+00:00",
+      "status": "valid"
+    },
+    {
+      "profile": "tls",
+      "subject": "station.factory.test",
+      "serial": "0x5f398b907134587f741d99a64fca8f6816a32c6d",
+      "expires": "2027-03-27T21:40:43+00:00",
+      "status": "valid"
+    }
+  ],
+  "openssl": {
+    "old_before": "accepted",
+    "old_after": "rejected: revoked",
+    "new_after": "accepted"
+  }
+}
